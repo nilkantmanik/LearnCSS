@@ -1,0 +1,13 @@
+#firstparam {
+    background-color: aqua;
+    width: 500px;
+    height: 300px;
+    border: 10px solid blue;
+}
+
+span {
+    background-color: aqua;
+    width: 500px;
+    height: 300px;
+    border: 10px solid blue;
+}
